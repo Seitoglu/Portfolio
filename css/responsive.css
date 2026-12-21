@@ -1,0 +1,95 @@
+/* responsive.css - медийни заявки (mobile-first) */
+
+/* ===== Таблет (768px и нагоре) ===== */
+@media (min-width: 768px) {
+  .nav-toggle {
+    display: none;
+  }
+
+  .nav {
+    display: block;
+    position: static;
+    padding: 0;
+    background: none;
+    border: none;
+  }
+
+  .nav__list {
+    flex-direction: row;
+    gap: var(--space-md);
+  }
+
+  /* Hero */
+  .hero__actions {
+    flex-direction: row;
+  }
+
+  .hero__text {
+    font-size: 1.125rem;
+  }
+
+  /* About */
+  .about__inner {
+    grid-template-columns: 1fr 2fr;
+    gap: var(--space-lg);
+  }
+
+  .about__media {
+    max-width: none;
+    margin-inline: 0;
+  }
+
+  /* ===== Education ===== */
+  .education__inner {
+    display: grid;
+    gap: var(--space-lg);
+  }
+
+  .education__heading {
+    margin-bottom: var(--space-md);
+  }
+
+  .section {
+    padding-block: var(--space-xl);
+  }
+
+  /* Projects */
+  .projects__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Contact */
+  .contact__list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ===== Десктоп (1024px и нагоре) ===== */
+@media (min-width: 1024px) {
+  .container {
+    padding-inline: var(--space-md);
+  }
+  /* Hero */
+  .hero__inner {
+    gap: var(--space-md);
+  }
+
+  .hero__text {
+    font-size: 1.25rem;
+  }
+
+  /* About */
+  .about__inner {
+    grid-template-columns: 1fr 1.6fr;
+  }
+
+  /* Education */
+  .education__inner {
+    grid-template-columns: repeat(2, 1fr);
+    align-items: start;
+  }
+
+  .projects__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

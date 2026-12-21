@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barash Seitoglu | Front-End Developer</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/variables.css">
+    <link rel="stylesheet" href="./css/base.css">
+    <link rel="stylesheet" href="./css/typography.css">
+    <link rel="stylesheet" href="./css/layout.css">
+    <link rel="stylesheet" href="./css/components.css">
+    <link rel="stylesheet" href="./css/sections.css">
+    <link rel="stylesheet" href="./css/responsive.css">
+
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container header__inner">
+            <a class="header__logo" href="#home">BS<span class="header__dot">.</span></a>
+
+            <nav class="nav" id="nav" aria-label="Main navigation" data-i18n-aria-label="nav.label">
+                <ul class="nav__list">
+                    <li><a class="nav__link" href="#about" data-i18n="nav.about">About</a></li>
+                    <li><a class="nav__link" href="#education" data-i18n="nav.education">Education</a></li>
+                    <li><a class="nav__link" href="#projects" data-i18n="nav.projects">Projects</a></li>
+                    <li><a class="nav__link" href="#contact" data-i18n="nav.contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header__actions">
+                <button class="lang-switch" type="button" aria-label="Switch language to Bulgarian"
+                    data-i18n-aria-label="lang.aria">BG</button>
+                <button class="nav-toggle" type="button" aria-label="Open menu" data-i18n-aria-label="nav.toggle"
+                    aria-expanded="false" aria-controls="nav">
+                    <span class="nav-toggle__bar"></span>
+                    <span class="nav-toggle__bar"></span>
+                    <span class="nav-toggle__bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section class="hero" id="home">
+            <div class="container hero__inner">
+                <p class="hero__greeting text-mono" data-i18n="hero.greeting">Hi, my name is</p>
+                <h1 class="hero__title" data-i18n="hero.author">Barash Seitoglu</h1>
+                <p class="hero__role" data-i18n="hero.role">Front-End Developer</p>
+                <p class="hero__text" data-i18n="hero.text">
+                    I build modern, responsive and accessible websites. I care about clean code and good user
+                    experience.
+                </p>
+                <div class="hero__actions">
+                    <a class="btn btn--primary" href="#projects" data-i18n="hero.cta.projects">View my work</a>
+                    <a class="btn btn--outline" href="#contact" data-i18n="hero.cta.contact">Contact me</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section about" id="about">
+            <div class="container about__inner">
+                <div class="about__media">
+                    <img class="about__photo" src="./images/profile/profile-picture.png"
+                        alt="Portrait of Barash Seitoglu" data-i18n-alt="about.alt" width="400" height="400">
+                </div>
+
+                <div class="about__content">
+                    <h2 class="section__title" data-i18n="about.title">About me</h2>
+                    <p data-i18n="about.text1">
+                        I'm a front-end developer who enjoys turning ideas into clean, fast and accessible interfaces.
+                    </p>
+                    <p data-i18n="about.text2">
+                        I work with HTML, CSS and JavaScript, and I'm always learning new tools. I'm looking for a team
+                        where I can grow and build things people enjoy using.
+                    </p>
+                </div>
+            </div>
+        </section>
+        <section class="section education" id="education">
+            <div class="container">
+                <h2 class="section__title" data-i18n="education.title">Education &amp; Courses</h2>
+
+                <div class="education__inner">
+
+                    <div class="education__column">
+                        <h3 class="education__heading" data-i18n="education.formal">Education</h3>
+                        <ol class="timeline">
+                            <li class="timeline__item">
+                                <span class="timeline__date">2021 – 2023</span>
+                                <h4 class="timeline__title" data-i18n="edu1.title">Master's degree in Software
+                                    Engineering</h4>
+                                <p class="timeline__place" data-i18n="edu1.place">Technical University of Varna</p>
+                                <p class="timeline__text" data-i18n="edu1.text">A short note about what you studied and
+                                    what you focused on.</p>
+                            </li>
+                            <li class="timeline__item">
+                                <span class="timeline__date">2017 – 2021</span>
+                                <h4 class="timeline__title" data-i18n="edu2.title">Bachelor's degree in Software and
+                                    Internet Technologies</h4>
+                                <p class="timeline__place" data-i18n="edu2.place">Technical University of Varna</p>
+                                <p class="timeline__text" data-i18n="edu2.text">A short note about what you studied and
+                                    what you focused on.</p>
+                            </li>
+                            <li class="timeline__item">
+                                <span class="timeline__date">2013 – 2017</span>
+                                <h4 class="timeline__title" data-i18n="edu3.title">High school diploma</h4>
+                                <p class="timeline__place" data-i18n="edu3.place">Vocational High School of Agriculture
+                                    "Todor Rachinski"</p>
+                                <p class="timeline__text" data-i18n="edu3.text">A short note about what you studied and
+                                    what you focused on.</p>
+                            </li>
+                        </ol>
+                    </div>
+
+                    <div class="education__column">
+                        <h3 class="education__heading" data-i18n="education.courses">Courses</h3>
+                        <ol class="timeline">
+                            <li class="timeline__item">
+                                <span class="timeline__date">2025</span>
+                                <h4 class="timeline__title">JavaScript Fundamentals</h4>
+                                <p class="timeline__place">Provider Name</p>
+                                <p class="timeline__text" data-i18n="course1.text">What the course covered and what you
+                                    built.</p>
+                                <ul class="tags">
+                                    <li class="tag">JavaScript</li>
+                                    <li class="tag">DOM</li>
+                                </ul>
+                            </li>
+                            <li class="timeline__item">
+                                <span class="timeline__date">2025</span>
+                                <h4 class="timeline__title">Responsive Web Design</h4>
+                                <p class="timeline__place">Provider Name</p>
+                                <p class="timeline__text" data-i18n="course2.text">What the course covered and what you
+                                    built.</p>
+                                <ul class="tags">
+                                    <li class="tag">HTML</li>
+                                    <li class="tag">CSS</li>
+                                </ul>
+                            </li>
+                            <li class="timeline__item">
+                                <span class="timeline__date" data-i18n="course3.date">2026 – Present</span>
+                                <h4 class="timeline__title">Current Course Name</h4>
+                                <p class="timeline__place">Provider Name</p>
+                            </li>
+                        </ol>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        <section class="section projects" id="projects">
+            <div class="container">
+                <h2 class="section__title" data-i18n="projects.title">Projects</h2>
+                <p class="projects__intro" data-i18n="projects.intro">A selection of things I've built.</p>
+
+                <div class="projects__grid">
+
+                    <article class="card">
+                        <img class="card__image" src="./images/projects/project.jpg" data-i18n-alt="project1.alt"
+                            alt="Screenshot of Project One" width="640" height="360" loading="lazy">
+                        <div class="card__body">
+                            <h3 class="card__title">Project One</h3>
+                            <p class="card__text" data-i18n="project1.text">
+                                A short description of what the project does and what problem it solves.
+                            </p>
+                            <ul class="tags">
+                                <li class="tag">HTML</li>
+                                <li class="tag">CSS</li>
+                                <li class="tag">JavaScript</li>
+                            </ul>
+                            <div class="card__links">
+                                <a class="btn btn--primary btn--sm" href="#" data-i18n="projects.demo">Live demo</a>
+                                <a class="btn btn--outline btn--sm" href="#" data-i18n="projects.code">Source code</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <img class="card__image" src="./images/projects/project.jpg" data-i18n-alt="project2.alt"
+                            alt="Screenshot of Project Two" width="640" height="360" loading="lazy">
+                        <div class="card__body">
+                            <h3 class="card__title">Project Two</h3>
+                            <p class="card__text" data-i18n="project2.text">
+                                A short description of what the project does and what problem it solves.
+                            </p>
+                            <ul class="tags">
+                                <li class="tag">HTML</li>
+                                <li class="tag">Sass</li>
+                                <li class="tag">JavaScript</li>
+                            </ul>
+                            <div class="card__links">
+                                <a class="btn btn--primary btn--sm" href="#" data-i18n="projects.demo">Live demo</a>
+                                <a class="btn btn--outline btn--sm" href="#" data-i18n="projects.code">Source code</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <img class="card__image" src="./images/projects/project.jpg" data-i18n-alt="project3.alt"
+                            alt="Screenshot of Project Three" width="640" height="360" loading="lazy">
+                        <div class="card__body">
+                            <h3 class="card__title">Project Three</h3>
+                            <p class="card__text" data-i18n="project3.text">
+                                A short description of what the project does and what problem it solves.
+                            </p>
+                            <ul class="tags">
+                                <li class="tag">React</li>
+                                <li class="tag">API</li>
+                            </ul>
+                            <div class="card__links">
+                                <a class="btn btn--primary btn--sm" href="#" data-i18n="projects.demo">Live demo</a>
+                                <a class="btn btn--outline btn--sm" href="#" data-i18n="projects.code">Source code</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <img class="card__image" src="./images/projects/project.jpg" data-i18n-alt="project4.alt"
+                            alt="Screenshot of Project Four" width="640" height="360" loading="lazy">
+                        <div class="card__body">
+                            <h3 class="card__title">Project Four</h3>
+                            <p class="card__text" data-i18n="project2.text">
+                                A short description of what the project does and what problem it solves.
+                            </p>
+                            <ul class="tags">
+                                <li class="tag">HTML</li>
+                                <li class="tag">Sass</li>
+                                <li class="tag">JavaScript</li>
+                            </ul>
+                            <div class="card__links">
+                                <a class="btn btn--primary btn--sm" href="#" data-i18n="projects.demo">Live demo</a>
+                                <a class="btn btn--outline btn--sm" href="#" data-i18n="projects.code">Source code</a>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+        <section class="section contact" id="contact">
+            <div class="container">
+                <h2 class="section__title" data-i18n="contact.title">Contact</h2>
+                <p class="contact__text" data-i18n="contact.text">
+                    I'm open to new opportunities. Feel free to reach out by email, phone or through my profiles.
+                </p>
+
+                <ul class="contact__list">
+                    <li class="contact__item">
+                        <span class="contact__label" data-i18n="contact.email">Email</span>
+                        <a class="contact__link" href="mailto:your@email.com">b.seitoglu@gmail.com</a>
+                    </li>
+                    <li class="contact__item">
+                        <span class="contact__label" data-i18n="contact.phone">Phone</span>
+                        <a class="contact__link" href="tel:+359000000000">+359 89 292 1390</a>
+                    </li>
+                    <li class="contact__item">
+                        <span class="contact__label">GitHub</span>
+                        <a class="contact__link" href="https://github.com/your-username" target="_blank"
+                            rel="noopener noreferrer">github.com/your-username</a>
+                    </li>
+                    <li class="contact__item">
+                        <span class="contact__label">LinkedIn</span>
+                        <a class="contact__link" href="https://www.linkedin.com/in/bar%C4%B1%C5%9F-seyito%C4%9Flu-bb3bba262/" target="_blank"
+                            rel="noopener noreferrer">Barash Seitoglu</a>
+                    </li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__inner">
+            <p class="footer__text">
+                &copy; <span class="js-year">2026</span> <span data-i18n="hero.author"> Barash Seitoglu</span>.
+                <span data-i18n="footer.rights">All rights reserved.</span>
+            </p>
+        </div>
+    </footer>
+
+<script src="./js/navigation.js" defer></script>
+<script src="./js/translation.js" defer></script>
+<script src="./js/script.js" defer></script>
+
+</body>
+
+
+</html>

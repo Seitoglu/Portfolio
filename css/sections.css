@@ -1,0 +1,144 @@
+/* sections.css - стилове за отделните секции */
+
+/* ===== Hero ===== */
+.hero {
+  display: flex;
+  align-items: center;
+  min-height: calc(100vh - var(--header-height));
+  padding-block: var(--space-lg);
+}
+
+.hero__inner {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.hero__greeting {
+  color: var(--color-accent);
+}
+
+.hero__title {
+  font-size: clamp(2.5rem, 9vw, 4.5rem);
+}
+
+.hero__role {
+  font-size: clamp(1.5rem, 5vw, 2.5rem);
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--color-muted);
+}
+
+.hero__text {
+  max-width: 55ch;
+  color: var(--color-muted);
+}
+
+.hero__actions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  margin-top: var(--space-sm);
+}
+
+/* ===== About ===== */
+.about__inner {
+  display: grid;
+  gap: var(--space-md);
+  align-items: center;
+}
+
+.about__content {
+  display: flex;
+  flex-direction: column;
+}
+
+.about__content p + p {
+  margin-top: var(--space-sm);
+}
+
+.about__media {
+  max-width: 280px;
+  margin-inline: auto;
+}
+
+.about__photo {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: var(--radius);
+  border: 2px solid var(--color-accent);
+  box-shadow: 12px 12px 0 var(--color-surface);
+}
+
+/* ===== Education ===== */
+.education__inner {
+  display: grid;
+  gap: var(--space-lg);
+}
+
+.education__heading {
+  margin-bottom: var(--space-md);
+}
+
+/* ===== Секции ===== */
+.section {
+  padding-block: var(--space-lg);
+}
+
+/* ===== Projects ===== */
+.projects__intro {
+  margin-bottom: var(--space-md);
+  color: var(--color-muted);
+}
+
+.projects__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-md);
+}
+
+/* ===== Contact ===== */
+.contact__text {
+  margin-bottom: var(--space-md);
+  color: var(--color-muted);
+}
+
+.contact__list {
+  display: grid;
+  gap: var(--space-sm);
+}
+
+.contact__item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding: var(--space-md);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  transition: border-color var(--transition), transform var(--transition);
+}
+
+.contact__item:hover {
+  border-color: var(--color-accent);
+  transform: translateY(-4px);
+}
+
+.contact__label {
+  font-family: var(--font-mono);
+  font-size: var(--fs-sm);
+  color: var(--color-muted);
+}
+
+.contact__link {
+  font-size: var(--fs-lg);
+  font-weight: 600;
+  color: var(--color-heading);
+  overflow-wrap: anywhere;
+}
+
+.contact__link:hover {
+  color: var(--color-accent);
+}
